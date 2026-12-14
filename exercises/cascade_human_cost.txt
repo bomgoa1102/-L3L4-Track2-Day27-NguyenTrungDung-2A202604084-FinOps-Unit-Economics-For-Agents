@@ -1,0 +1,28 @@
+human_cost_usd = 0 
+Baseline: {'threshold': None, 'resolution_rate': 0.983, 'escalation_rate': 1.0, 'total_cost': 8.046994, 'cost_per_resolved': 0.008186158697863682} 
+Selected: {'threshold': 0.6, 'resolution_rate': 0.905, 'escalation_rate': 0.174, 'total_cost': 1.804843700000001, 'cost_per_resolved': 0.0019943024309392278}
+{'threshold': 0.0, 'resolution_rate': 0.818, 'escalation_rate': 0.0, 'total_cost': 0.40234969999999964, 'cost_per_resolved': 0.0004918700488997551}
+{'threshold': 0.1, 'resolution_rate': 0.818, 'escalation_rate': 0.0, 'total_cost': 0.40234969999999964, 'cost_per_resolved': 0.0004918700488997551}
+{'threshold': 0.2, 'resolution_rate': 0.818, 'escalation_rate': 0.0, 'total_cost': 0.40234969999999964, 'cost_per_resolved': 0.0004918700488997551}
+{'threshold': 0.3, 'resolution_rate': 0.818, 'escalation_rate': 0.0, 'total_cost': 0.40234969999999964, 'cost_per_resolved': 0.0004918700488997551}
+{'threshold': 0.4, 'resolution_rate': 0.847, 'escalation_rate': 0.056, 'total_cost': 0.8580656999999993, 'cost_per_resolved': 0.001013064580873671}
+{'threshold': 0.5, 'resolution_rate': 0.874, 'escalation_rate': 0.107, 'total_cost': 1.2650176999999996, 'cost_per_resolved': 0.0014473886727688783}
+{'threshold': 0.6, 'resolution_rate': 0.905, 'escalation_rate': 0.174, 'total_cost': 1.804843700000001, 'cost_per_resolved': 0.0019943024309392278}
+{'threshold': 0.7, 'resolution_rate': 0.938, 'escalation_rate': 0.24, 'total_cost': 2.3374897000000043, 'cost_per_resolved': 0.002491993283582094}
+{'threshold': 0.8, 'resolution_rate': 0.971, 'escalation_rate': 0.42, 'total_cost': 3.7719657, 'cost_per_resolved': 0.0038846196704428425}
+{'threshold': 0.9, 'resolution_rate': 0.98, 'escalation_rate': 0.707, 'total_cost': 6.0766557, 'cost_per_resolved': 0.006200669081632653}
+{'threshold': 1.0, 'resolution_rate': 0.983, 'escalation_rate': 1.0, 'total_cost': 8.449343699999993, 'cost_per_resolved': 0.00859546663275686}
+human_cost_usd = 1.5 
+Baseline: {'threshold': None, 'resolution_rate': 0.983, 'escalation_rate': 1.0, 'total_cost': 33.546994, 'cost_per_resolved': 0.034127155645981684} 
+Selected: {'threshold': 1.0, 'resolution_rate': 0.983, 'escalation_rate': 1.0, 'total_cost': 33.94934369999995, 'cost_per_resolved': 0.034536463580874824}
+{'threshold': 0.0, 'resolution_rate': 0.818, 'escalation_rate': 0.0, 'total_cost': 273.40234970000006, 'cost_per_resolved': 0.33423270134474337}
+{'threshold': 0.1, 'resolution_rate': 0.818, 'escalation_rate': 0.0, 'total_cost': 273.40234970000006, 'cost_per_resolved': 0.33423270134474337}
+{'threshold': 0.2, 'resolution_rate': 0.818, 'escalation_rate': 0.0, 'total_cost': 273.40234970000006, 'cost_per_resolved': 0.33423270134474337}
+{'threshold': 0.3, 'resolution_rate': 0.818, 'escalation_rate': 0.0, 'total_cost': 273.40234970000006, 'cost_per_resolved': 0.33423270134474337}
+{'threshold': 0.4, 'resolution_rate': 0.847, 'escalation_rate': 0.056, 'total_cost': 230.35806569999997, 'cost_per_resolved': 0.2719693809917355}
+{'threshold': 0.5, 'resolution_rate': 0.874, 'escalation_rate': 0.107, 'total_cost': 190.26501770000013, 'cost_per_resolved': 0.2176945282608697}
+{'threshold': 0.6, 'resolution_rate': 0.905, 'escalation_rate': 0.174, 'total_cost': 144.30484370000008, 'cost_per_resolved': 0.1594528659668509}
+{'threshold': 0.7, 'resolution_rate': 0.938, 'escalation_rate': 0.24, 'total_cost': 95.33748969999995, 'cost_per_resolved': 0.10163911481876327}
+{'threshold': 0.8, 'resolution_rate': 0.971, 'escalation_rate': 0.42, 'total_cost': 47.27196570000001, 'cost_per_resolved': 0.04868379577754893}
+{'threshold': 0.9, 'resolution_rate': 0.98, 'escalation_rate': 0.707, 'total_cost': 36.07665569999998, 'cost_per_resolved': 0.03681291397959182}
+{'threshold': 1.0, 'resolution_rate': 0.983, 'escalation_rate': 1.0, 'total_cost': 33.94934369999995, 'cost_per_resolved': 0.034536463580874824}
